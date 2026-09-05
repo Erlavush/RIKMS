@@ -79,10 +79,12 @@ OWASP ZAP uses the same target allowlist and private-output contract through `se
 
 ## Quality checks
 
+Use the project-level wrappers where available so local checks match the repository's configured test and analysis commands:
+
 ```bash
-php artisan test
+composer test
 vendor/bin/pint --test
-vendor/bin/phpstan analyse --memory-limit=1G
+composer analyse
 npm run check
 ```
 
